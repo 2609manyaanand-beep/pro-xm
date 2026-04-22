@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+backend/.env
+backend/venv/
+
+# Node
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test scripts (one-offs)
+backend/test_*.py
+backend/view_users.py
+backend/clean_db.py
+backend/list_all_creds.py
+backend/create_standard_users.py
+backend/test_sync.py
+backend/test_judge.py
+backend/test_auth_logic.py
